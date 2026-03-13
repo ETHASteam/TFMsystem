@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<title>TFM Agent v3 – Elektro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>TFM Agent v3 – Elektro</h1>
+
+<label>System</label>
+<select id="system">
+<option value="433">433 Stikkontakter</option>
+<option value="434">434 Belysning</option>
+<option value="436">436 UPS</option>
+<option value="443">443 Elbillading</option>
+</select>
+
+<label>Lokasjon (rom)</label>
+<input id="location" placeholder="Eks: 320.01">
+
+<label>Komponent</label>
+<select id="component">
+<option value="UEA">UEA – Stikkontakt</option>
+<option value="UPA">UPA – Armatur innfelt</option>
+<option value="UPD">UPD – Armatur vegg</option>
+<option value="UEC">UEC – Elbillader</option>
+<option value="NBC">NBC – Batteri</option>
+</select>
+
+<label>Antall</label>
+<input id="count" type="number" value="1">
+
+<button onclick="generate()">Generer TFM</button>
+
+<h2>Resultat</h2>
+<pre id="result"></pre>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
